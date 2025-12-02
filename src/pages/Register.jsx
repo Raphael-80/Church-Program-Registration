@@ -179,7 +179,7 @@ export default function Register() {
         id="message"
         name="message"
         className="border border-gray-300 p-2 rounded h-28"
-        placeholder='Prayer Request(Optional)'
+        placeholder='Expectations for the program'
       />
       <ValidationError prefix="Message" field="message" errors={state.errors} />
 
